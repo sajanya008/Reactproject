@@ -1,0 +1,61 @@
+/* MAIN FOOTER BACKGROUND */
+.footer-section {
+  background: #1a1a1a;
+  color: #ccc;
+  position: relative;
+}
+
+/* WAVE SHAPE */
+.footer-wave svg {
+  width: 100%;
+  display: block;
+  margin-bottom: -5px;
+}
+
+/* ABOUT TEXT */
+.footer-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+/* LINKS */
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+  color: #ddd;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-links li:hover {
+  color:#f37627;
+  transform: translateX(5px);
+}
+
+/* SOCIAL ICONS */
+.social-icons i {
+  font-size: 22px;
+  margin-right: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.social-icons i:hover {
+  color: #f37627;
+  transform: translateY(-4px);
+}
+
+/* COPYRIGHT */
+.footer-bottom {
+  background: #111;
+  text-align: center;
+  padding: 15px;
+  color: #bbb;
+  border-top: 1px solid #333;
+  font-size: 15px;
+}

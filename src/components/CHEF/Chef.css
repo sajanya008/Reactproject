@@ -1,0 +1,11 @@
+.chef-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.chef-card img:hover {
+  transform: scale(1.12);
+  box-shadow: 0 0 20px rgba(245, 245, 245, 0.911);
+}

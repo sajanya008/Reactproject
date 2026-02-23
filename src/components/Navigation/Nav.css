@@ -1,0 +1,25 @@
+.navbar-toggler {
+  background-color: #ff9800;
+  border-radius: 8px;
+  padding: 6px 10px;
+  border: 1px solid #ff9800;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+.navbar-custom {
+  background-color: black;
+
+
+}
+
+/* Toggle click cheyyumbo (collapsed open state) */
+.navbar-collapse {
+  background-color:black;
+}
+
+/* Optional: smooth look */
+.navbar {
+  transition: background-color 0.3s ease;
+}
